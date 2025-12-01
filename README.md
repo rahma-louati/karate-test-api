@@ -118,18 +118,21 @@ src/test/resources/features
 karate-api-project
 │
 ├── src
-│   ├── test
-│   │   ├── java
-│   │   │   └── execution
-│   │   │       └── scenarios
-│   │   │           └── TestRunner.java
-│   │   └── resources
-│   │       └── features
-│   │           └── *.feature
-│   └── karate-config.js
+│   └── test
+│       ├── java
+│       │   └── execution
+│       │       └── scenarios
+│       │           └── TestRunner.java
+│       └── resources
+│           └── features
+│               └── *.feature
+│
+├── karate-config.js
 │
 ├── pom.xml
+│
 └── README.md
+
 
 
 ---
